@@ -1,18 +1,24 @@
-<!-- Generated from profile.json. To update: python3 scripts/render-profile.py -->
+<!-- Edit profile.json and run python3 scripts/render-profile.py to update this profile. -->
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/profile-mobile.svg">
-    <img src="./assets/profile.svg" alt="About the researcher. I&#x27;m Yeonoh Park (박연오), a Computer Engineering undergraduate at Seoul National University of Science and Technology (SeoulTech) and an undergraduate researcher at the Cryptography Information Security Laboratory. I study how identity, authority, and trust move across software boundaries, and whether software enforces the security boundaries it is intended to provide. Interests: Vulnerability research; System security; Cryptography; Computer systems. Cryptography Information Security Laboratory: Undergraduate Researcher. TCP · Computer Science and Information Technology Club: Leader. STCE · SeoulTech Crypto Engine: Member. Research in numbers. Authorization boundaries, tenant isolation, credential handling, workflow execution, plugins, and APIs across open-source projects and coordinated disclosure programs. 5 CVE identifiers (2 published · 3 reserved). 13 Vendor-confirmed (outcomes). 92 Submitted reports (Mar 22–Aug 13, 2026). 40 Products / workspaces (research coverage). The 92 reports were submitted from March 22 to August 13, 2026. The 13 vendor-confirmed outcomes include subsequent confirmations and publications. How I work. 1. Model the boundary. Identify the identities, capabilities, data domains, and trust transitions that define a system&#x27;s expected security properties. 2. Follow authority. Trace how identity and scope propagate between components, looking for changes in how authority is interpreted. 3. Check the evidence. Use bounded local validation and competing explanations to distinguish a boundary failure from expected behavior. 4. Coordinate disclosure. Separate technical impact from reportability, account for prior work, document limitations, and work with vendors on disclosure. Published findings. Jenkins. CVE-2026-84677 PUBLISHED. Stored XSS in update-center2, affecting 3.18.3 and earlier and fixed in 3.18.4. Published September 2, 2026 · Reporter credit. ToolJet. CVE-2026-82872 PUBLISHED. A vendor-accepted authorization boundary vulnerability. Advisory: August 7, 2026 · CVE: August 31, 2026 · Finder credit. Coordinated outcomes. Dify. CVE-2026-59210 RESERVED. Accepted; fix shipped since 1.16.0. CVE reserved; advisory publication pending. Apache DolphinScheduler. CVE-2026-57590, CVE-2026-66082 RESERVED. Two separately vendor-confirmed findings with reporter credit. Both CVEs are reserved; severity, remediation, and advisory details remain pending. Grafana.  ACCEPTED. CVE, remediation, and advisory coordination pending. ToolJet · separate report.  ACCEPTED. Accepted with reporter credit; CVE assignment, remediation, and advisory publication pending. authentik.  VALIDATED. Fix verification, CVE assignment, advisory publication, and public attribution pending. Five additional outcomes.  COORDINATED. Accepted or otherwise confirmed by their vendors. Product identities and technical details remain private during coordinated disclosure. Publication. Gold Prize. Analysis of Privilege Transfer Vulnerabilities in Messenger-Based Local AI Agents. 메신저 기반 로컬 AI 에이전트의 권한 전이 취약점 분석. This work examines privilege transfer and authorization boundaries in messenger-based local AI agents. Authors: 박연오 · 최도현 · 김역 · 이창훈 · 손기욱†. 2026 Summer Conference of the Korea Digital Contents Society. Undergraduate Paper Competition. July 1–3, 2026. Conference proceedings and program book. Education &amp; honors. 2024–present · Seoul National University of Science and Technology · B.S. in Computer Engineering · In progress. 2021–2024 · Busan Science High School. 2026: Gold Prize · Korea Digital Contents Society Undergraduate Paper Competition (the paper above). 2024: 12th K-Hackathon finalist; MATLAB Student AI Contest finalist. 2023: Busan SW/AI Education Hackathon Grand Prize; Busan Science Exhibition Encouragement Prize. 2022: Busan Future Scientist Award Grand Prize; National High School Club SW/AI Contest Encouragement Prize; Busan Science Exhibition Encouragement Prize. Let&#x27;s connect. Research collaboration &amp; security inquiries. Email is the best way to reach me. 24101209@seoultech.ac.kr. LinkedIn: https://www.linkedin.com/in/yeonohpark/ Discord: https://discord.com/users/495616210835079178 Instagram: https://www.instagram.com/dus_oh24/" width="100%">
-  </picture>
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/profile-mobile.svg">
+  <img src="./assets/profile.svg" width="100%" alt="Security researcher Yeonoh Park 박연오 I&#x27;m a Computer Engineering undergraduate at SeoulTech and a security researcher in its Cryptography Information Security Laboratory. I study how software checks a user&#x27;s permissions when a request crosses a project or workspace boundary. Vulnerability research 18 vendor-confirmed outcomes 12 CVE identifiers (11 published, 1 reserved) Apache DolphinScheduler Four published findings on project authorization in task groups, workflows, and schedules. ToolJet Four published findings on workspace isolation and access to database tables, files, and secrets. Paper &amp; recognition Analysis of Privilege Transfer Vulnerabilities in Messenger-Based Local AI Agents Gold Prize, Undergraduate Paper Competition Korea Digital Contents Society · Summer Conference 2026 KDFS Challenge 2026 Student track · 최우수상 · Team 어린이탐정단 At SeoulTech I lead Team Crazy Performance (TCP) and am a member of SeoulTech Crypto Engine (STCE).">
+</picture>
 
-<p align="center">
-  <a href="mailto:24101209@seoultech.ac.kr">Email</a> ·
-  <a href="https://www.linkedin.com/in/yeonohpark/">LinkedIn</a> · <a href="https://discord.com/users/495616210835079178">Discord</a> · <a href="https://www.instagram.com/dus_oh24/">Instagram</a><br>
-  <sub>
-    <a href="https://www.jenkins.io/security/advisory/2026-09-02/">Jenkins advisory</a> ·
-    <a href="https://nvd.nist.gov/vuln/detail/cve-2026-82872">ToolJet CVE</a> ·
-    <a href="https://dcs.or.kr/conference/summer2026/notice/article/1086">Conference proceedings</a>
-  </sub>
-</p>
+[Email](mailto:24101209@seoultech.ac.kr) · [LinkedIn](https://www.linkedin.com/in/yeonohpark/) · [Conference proceedings](https://dcs.or.kr/conference/summer2026/notice/article/1086) · [KDFS team results](https://www.k-dfs.co.kr/notice/?bmode=view&idx=175574567)
+
+<details>
+<summary>Research record · December 7, 2026</summary>
+
+| Project | CVE status | Identifiers |
+| --- | --- | --- |
+| Apache DolphinScheduler | Published | CVE-2026-57590, CVE-2026-71897, CVE-2026-66082, CVE-2026-66084 |
+| ToolJet | Published | CVE-2026-82872, CVE-2026-137532, CVE-2026-137534, CVE-2026-137535 |
+| Grafana | Published | CVE-2026-81841 |
+| authentik | Published | CVE-2026-94609 |
+| Jenkins | Published | CVE-2026-84677 |
+| Dify | Reserved | CVE-2026-59210 |
+
+My research covered 40 products and workspaces. Proton lists me as a security contributor. Five additional vendor-confirmed cases remain under coordinated disclosure.
+
+</details>
